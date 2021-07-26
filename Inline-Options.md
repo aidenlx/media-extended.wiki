@@ -1,4 +1,5 @@
 There are several options available for media embed/link to set up playback. 
+For inline size control for embeds, check [here](./Embed-Size-Control)
 
 |   suffix    |                      option                       |
 | :---------: | :-----------------------------------------------: |
