@@ -5,4 +5,9 @@ With Media Extended, [Media Fragment URI](./media-fragment-uri) can be used to r
 - external link: `[5s→10s](http://link/to/test.mp4#t=5,10`
 - external embeds: `![](http://link/to/test.mp4#t=5,10`
 
-PS: in media view, there are several ways to get the current time from media and automatically create timestamps for you. [See here](./get-timestamp) for more details. 
+***
+
+Note:
+
+- In media view, there are several ways to get the current time from media and automatically create timestamps for you. [See here](./get-timestamp) for more details. 
+- There are some inline options that can be used to control play behavior. [See here](./inline-options) for more details. 
