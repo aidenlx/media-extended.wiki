@@ -1,0 +1,1 @@
+You can find speed control panel in the setting menu ⚙
