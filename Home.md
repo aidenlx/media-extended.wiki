@@ -1,1 +1,1 @@
-Welcome to the media-extended wiki!
+This is document for Media Extended v2, for v3+, check out https://media-extended.vercel.app/
